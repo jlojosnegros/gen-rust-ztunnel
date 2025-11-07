@@ -76,12 +76,16 @@ Resources.md + Glossary.md (referencia constante)
 - ✅ Capacidad para compilar, depurar y modificar ztunnel
 - ✅ Listo para contribuir PRs de calidad
 
-### Opción: Traducción al Inglés
+### ✅ Traducción al Inglés - COMPLETADA
 
-1. Traducir todos los módulos completados (00-10, resources, glossary)
-2. Proceso documentado en `CONTRIBUTING.md`
-3. Mantener rigor técnico y links verificados
-4. Tiempo estimado: 20-30 horas
+La traducción completa al inglés ha sido finalizada:
+
+1. ✅ Todos los módulos (00-10, resources, glossary) traducidos
+2. ✅ Calidad profesional mantenida
+3. ✅ Todos los enlaces verificados y funcionales
+4. ✅ Estructura y código preservados
+
+**Disponible en**: `curso-ztunnel/en/`
 
 ---
 
@@ -238,7 +242,8 @@ Cada módulo incluye:
 | ------------------------------------ | ------------------------------------- |
 | **Líneas de contenido técnico**      | ~9,317                                |
 | **Módulos completos**                | 13 (00-10 + resources + glossary)     |
-| **Módulos pendientes**               | 0 (curso completo en español)         |
+| **Idiomas disponibles**              | Español (es/) e Inglés (en/)          |
+| **Módulos pendientes**               | 0 (curso completo en ambos idiomas)   |
 | **Ejemplos de código**               | 50+ ejecutables                       |
 | **Ejercicios**                       | 30+ guiados + 11 desafíos             |
 | **Recursos curados**                 | 36 con URLs verificadas               |
@@ -246,7 +251,7 @@ Cada módulo incluye:
 | **Fuentes citadas**                  | 60+ (docs oficiales, RFCs, artículos) |
 | **Diagramas**                        | 15+ (Mermaid, ASCII)                  |
 | **Tiempo estimado (curso completo)** | 60-80 horas                           |
-| **Pendiente**                        | Traducción al inglés                  |
+| **Estado final**                     | ✅ Completo en español e inglés       |
 
 ---
 

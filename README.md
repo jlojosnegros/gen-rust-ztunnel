@@ -145,29 +145,30 @@ El código fuente de ztunnel está © Istio Authors.
 
 ## ✨ Estado del Curso
 
-### ✅ CURSO COMPLETO EN ESPAÑOL
+### ✅ CURSO COMPLETO EN ESPAÑOL E INGLÉS
 
-| Módulo | Archivo                                                         | Líneas | Contenido                                            |
-| ------ | --------------------------------------------------------------- | ------ | ---------------------------------------------------- |
-| 00     | [00-roadmap.md](./es/00-roadmap.md)                             | 464    | Roadmap, configuración, metodología                  |
-| 01     | [01-rust-foundations.md](./es/01-rust-foundations.md)           | 1,210  | Fundamentos de Rust (traits, error handling, macros) |
-| 02     | [02-ownership-deep-dive.md](./es/02-ownership-deep-dive.md)     | 994    | Ownership, lifetimes, smart pointers                 |
-| 03     | [03-async-rust.md](./es/03-async-rust.md)                       | 1,046  | Async/await, Tokio, Future, Pin, canales             |
-| 04     | [04-networking-io.md](./es/04-networking-io.md)                 | 972    | TCP/UDP, TLS/mTLS, Serde, Protobuf, gRPC             |
-| 05     | [05-testing-observability.md](./es/05-testing-observability.md) | 686    | Testing, tracing, Prometheus metrics                 |
-| 06     | [06-performance-security.md](./es/06-performance-security.md)   | 577    | Profiling, benchmarks, unsafe, auditorías            |
-| 07     | [07-ztunnel-architecture.md](./es/07-ztunnel-architecture.md)   | 679    | Arquitectura ztunnel e Istio Ambient                 |
-| 08     | [08-ztunnel-development.md](./es/08-ztunnel-development.md)     | 620    | Build, testing, debugging, presubmit                 |
-| 09     | [09-ztunnel-codebase.md](./es/09-ztunnel-codebase.md)           | 652    | Tour del código, patrones, flujos E2E                |
-| 10     | [10-capstone.md](./es/10-capstone.md)                           | 739    | Proyecto final, contribución real                    |
-| -      | [resources.md](./es/resources.md)                               | 307    | 36 recursos curados y verificados                    |
-| -      | [glossary.md](./es/glossary.md)                                 | 371    | 60+ términos técnicos con fuentes                    |
+| Módulo | Español                                                         | English                                                         | Líneas | Contenido                                            |
+| ------ | --------------------------------------------------------------- | --------------------------------------------------------------- | ------ | ---------------------------------------------------- |
+| 00     | [00-roadmap.md](./es/00-roadmap.md)                             | [00-roadmap.md](./en/00-roadmap.md)                             | 464    | Roadmap, configuración, metodología                  |
+| 01     | [01-rust-foundations.md](./es/01-rust-foundations.md)           | [01-rust-foundations.md](./en/01-rust-foundations.md)           | 1,210  | Fundamentos de Rust (traits, error handling, macros) |
+| 02     | [02-ownership-deep-dive.md](./es/02-ownership-deep-dive.md)     | [02-ownership-deep-dive.md](./en/02-ownership-deep-dive.md)     | 994    | Ownership, lifetimes, smart pointers                 |
+| 03     | [03-async-rust.md](./es/03-async-rust.md)                       | [03-async-rust.md](./en/03-async-rust.md)                       | 1,046  | Async/await, Tokio, Future, Pin, canales             |
+| 04     | [04-networking-io.md](./es/04-networking-io.md)                 | [04-networking-io.md](./en/04-networking-io.md)                 | 972    | TCP/UDP, TLS/mTLS, Serde, Protobuf, gRPC             |
+| 05     | [05-testing-observability.md](./es/05-testing-observability.md) | [05-testing-observability.md](./en/05-testing-observability.md) | 686    | Testing, tracing, Prometheus metrics                 |
+| 06     | [06-performance-security.md](./es/06-performance-security.md)   | [06-performance-security.md](./en/06-performance-security.md)   | 577    | Profiling, benchmarks, unsafe, auditorías            |
+| 07     | [07-ztunnel-architecture.md](./es/07-ztunnel-architecture.md)   | [07-ztunnel-architecture.md](./en/07-ztunnel-architecture.md)   | 679    | Arquitectura ztunnel e Istio Ambient                 |
+| 08     | [08-ztunnel-development.md](./es/08-ztunnel-development.md)     | [08-ztunnel-development.md](./en/08-ztunnel-development.md)     | 620    | Build, testing, debugging, presubmit                 |
+| 09     | [09-ztunnel-codebase.md](./es/09-ztunnel-codebase.md)           | [09-ztunnel-codebase.md](./en/09-ztunnel-codebase.md)           | 652    | Tour del código, patrones, flujos E2E                |
+| 10     | [10-capstone.md](./es/10-capstone.md)                           | [10-capstone.md](./en/10-capstone.md)                           | 739    | Proyecto final, contribución real                    |
+| -      | [resources.md](./es/resources.md)                               | [resources.md](./en/resources.md)                               | 307    | 36 recursos curados y verificados                    |
+| -      | [glossary.md](./es/glossary.md)                                 | [glossary.md](./en/glossary.md)                                 | 371    | 60+ términos técnicos con fuentes                    |
 
-**Total**: ~9,317 líneas de contenido técnico riguroso + ejemplos ejecutables
+**Total**: ~9,317 líneas de contenido técnico riguroso + ejemplos ejecutables (por idioma)
 
-### 🎯 El Curso Está COMPLETO
+### 🎯 El Curso Está COMPLETO en Ambos Idiomas
 
-✅ **Todos los módulos** (00-10) completados en español
+✅ **Todos los módulos** (00-10) completados en español e inglés
+✅ **Traducción profesional** manteniendo calidad técnica
 ✅ **Ejemplos ejecutables** en cada módulo
 ✅ **Ejercicios y desafíos** progresivos
 ✅ **Fuentes verificadas** para cada afirmación técnica
@@ -180,15 +181,27 @@ El código fuente de ztunnel está © Istio Authors.
 3. **Practica** con ejercicios de cada módulo
 4. **Contribuye** con el proyecto capstone (módulo 10)
 
-### 📝 Pendiente
+### ✅ Traducción al Inglés - COMPLETADA
 
-- [ ] Traducción al inglés (directorio `en/`)
-- [ ] Módulos adicionales opcionales (según feedback)
+La traducción completa al inglés está disponible en el directorio `en/` con todos los 13 módulos traducidos profesionalmente manteniendo:
+
+- ✅ Todos los bloques de código intactos
+- ✅ Todos los enlaces y URLs funcionales
+- ✅ Toda la estructura markdown
+- ✅ Terminología técnica apropiada
+
+**Total en inglés**: ~9,318 líneas de contenido técnico
+
+### 📝 Futuras Mejoras (Opcionales)
+
+- [ ] Módulos adicionales avanzados (según feedback)
+- [ ] Videos complementarios
+- [ ] Ejercicios interactivos
 
 ---
 
 **Última actualización**: 2025-11-07
-**Versión**: 1.0.0 (Completo)
+**Versión**: 1.0.0 (Completo - Español e Inglés)
 **Mantenedores**: Comunidad ztunnel/Istio
 
 ---
